@@ -1,7 +1,5 @@
 # 🛡️ NIAT MK: Smart Biometric Attendance System
 
-<p align="center"><img src="static/brand/lenlu-groups.svg" width="92" height="106" alt="Lenlu Groups"></p>
-
 <div align="center">
 
 ![Project Banner](IMGS/IMG%201.png)
@@ -456,3 +454,7 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 **Developed with ❤️ for secure and efficient attendance management.**
 
 </div>
+
+---
+
+<p><img src="static/brand/lenlu-groups.svg" width="25" height="29" alt="" valign="middle"> <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/e2c-sas/">A digital product by Lenlu Groups</a></p>

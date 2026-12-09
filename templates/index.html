@@ -2088,7 +2088,7 @@
     <!-- Topbar -->
     <header class="topbar">
         <a class="topbar-brand" href="#">
-            <img src="{{ url_for('static', filename='brand/lenlu-groups.svg') }}" width="30" height="34" alt="Lenlu Groups" style="flex-shrink:0;object-fit:contain">
+            <div class="brand-icon"><i class="fas fa-fingerprint"></i></div>
             <span>Authentication Portal</span>
         </a>
         <div class="topbar-divider"></div>
@@ -2489,7 +2489,8 @@
                 </div>
             </div>
 
-        </main>
+            <footer class="lenlu-product-footer" style="padding:10px 14px;text-align:center"><span class="lenlu-groups-endorsement" style="display:inline-flex;align-items:center;gap:7px;border-radius:6px;padding:4px 8px;background:#0b1120;color:#fff;font:500 12px/1.4 system-ui,sans-serif"><img src="{{ url_for('static', filename='brand/lenlu-groups-mono.svg') }}" width="14" height="16" alt="" style="display:block;flex:none;object-fit:contain"><span>A digital product by Lenlu Groups</span></span></footer>
+                </main>
     </div>
 
     <!-- Status Panel -->
