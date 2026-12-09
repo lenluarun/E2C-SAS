@@ -457,4 +457,12 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ---
 
-<p><img src="static/brand/lenlu-groups.svg" width="25" height="29" alt="" valign="middle"> <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/e2c-sas/">A digital product by Lenlu Groups</a></p>
+<p>
+  <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/e2c-sas/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="static/brand/lenlu-groups-lockup-mono.svg">
+      <img src="static/brand/lenlu-groups-lockup.svg" width="160" height="56" alt="">
+    </picture><br>
+    A digital product by Lenlu Groups
+  </a>
+</p>
