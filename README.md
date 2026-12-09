@@ -1,5 +1,7 @@
 # 🛡️ NIAT MK: Smart Biometric Attendance System
 
+<p align="center"><img src="static/brand/lenlu-groups.svg" width="92" height="106" alt="Lenlu Groups"></p>
+
 <div align="center">
 
 ![Project Banner](IMGS/IMG%201.png)
